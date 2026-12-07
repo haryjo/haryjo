@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#ffffff" fill-opacity="0.05"/></pattern>
+  <filter id="glow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="clip"><rect width="1200" height="300" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+  <rect width="1200" height="300" fill="#0F1218"/>
+  <rect width="1200" height="300" fill="url(#dots)"/>
+</g>
+<rect x="0.5" y="0.5" width="1199" height="299" rx="20" fill="none" stroke="#252A35"/>
+
+<g transform="translate(64,0)">
+  <rect y="72" width="196" height="28" rx="14" fill="#7DD3FC" fill-opacity="0.08" stroke="#7DD3FC" stroke-opacity="0.35"/>
+  <text x="98" y="91" text-anchor="middle" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="13" fill="#7DD3FC" letter-spacing="1">AI AGENT ENGINEER</text>
+  <text y="168" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="64" font-weight="700" fill="#E8ECF2" letter-spacing="-1.5">Ny Ranto</text>
+  <text y="210" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="20" fill="#8B93A3">Multi-agent systems · LLM workflows · MCP integrations</text>
+</g>
+
+<line x1="960" y1="150" x2="820" y2="70" stroke="#7DD3FC" stroke-opacity="0.45" stroke-width="1.5"/><line x1="960" y1="150" x2="1100" y2="70" stroke="#7DD3FC" stroke-opacity="0.45" stroke-width="1.5"/><line x1="960" y1="150" x2="820" y2="230" stroke="#7DD3FC" stroke-opacity="0.45" stroke-width="1.5"/><line x1="960" y1="150" x2="1100" y2="230" stroke="#7DD3FC" stroke-opacity="0.45" stroke-width="1.5"/>
+<circle r="3.5" fill="#7DD3FC" filter="url(#glow)"><animateMotion dur="2.6s" begin="0.0s" repeatCount="indefinite" path="M960,150 L820,70"/><animate attributeName="opacity" values="0;1;1;0" dur="2.6s" begin="0.0s" repeatCount="indefinite"/></circle><circle r="3.5" fill="#7DD3FC" filter="url(#glow)"><animateMotion dur="2.6s" begin="0.65s" repeatCount="indefinite" path="M960,150 L1100,70"/><animate attributeName="opacity" values="0;1;1;0" dur="2.6s" begin="0.65s" repeatCount="indefinite"/></circle><circle r="3.5" fill="#7DD3FC" filter="url(#glow)"><animateMotion dur="2.6s" begin="1.3s" repeatCount="indefinite" path="M960,150 L820,230"/><animate attributeName="opacity" values="0;1;1;0" dur="2.6s" begin="1.3s" repeatCount="indefinite"/></circle><circle r="3.5" fill="#7DD3FC" filter="url(#glow)"><animateMotion dur="2.6s" begin="1.9500000000000002s" repeatCount="indefinite" path="M960,150 L1100,230"/><animate attributeName="opacity" values="0;1;1;0" dur="2.6s" begin="1.9500000000000002s" repeatCount="indefinite"/></circle>
+<circle cx="960" cy="150" r="12" fill="none" stroke="#7DD3FC" stroke-width="1.5">
+  <animate attributeName="r" values="12;30" dur="2.6s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0.7;0" dur="2.6s" repeatCount="indefinite"/>
+</circle>
+<circle cx="960" cy="150" r="12" fill="#161A22" stroke="#7DD3FC" stroke-width="2" filter="url(#glow)"/>
+<circle cx="960" cy="150" r="4" fill="#7DD3FC"/>
+<text x="960" y="186" text-anchor="middle" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="13" fill="#7DD3FC">agent</text>
+<circle cx="820" cy="70" r="7" fill="#161A22" stroke="#7DD3FC" stroke-width="1.5"/><text x="806" y="74" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="13" fill="#8B93A3">llm</text><circle cx="1100" cy="70" r="7" fill="#161A22" stroke="#7DD3FC" stroke-width="1.5"/><text x="1114" y="74" text-anchor="start" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="13" fill="#8B93A3">tools</text><circle cx="820" cy="230" r="7" fill="#161A22" stroke="#7DD3FC" stroke-width="1.5"/><text x="806" y="234" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="13" fill="#8B93A3">memory</text><circle cx="1100" cy="230" r="7" fill="#161A22" stroke="#7DD3FC" stroke-width="1.5"/><text x="1114" y="234" text-anchor="start" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="13" fill="#8B93A3">api</text>
+</svg>
