@@ -7,3 +7,7 @@ I build AI agents that plug into the tools a business already uses: support desk
 Most of my work is orchestrating several agents with **LangGraph**, giving them access to tools through **MCP**, and using **n8n** when a plain workflow does the job better than an agent. Everything is written in Python or TypeScript and deployed in Docker.
 
 <br/>
+
+<img src="./assets/stack.svg" width="100%" alt="Stack"/>
+
+<br/>
